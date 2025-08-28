@@ -1,0 +1,1 @@
+This folder will contain generated outputs like GDDs and planning documents.
